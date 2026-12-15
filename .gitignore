@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# STM32CubeIDE build output
+firmware/Debug/
+firmware/Release/
+*.o
+*.d
+*.su
+*.elf
+*.map
+*.list
+
+# KiCad local and temporary files
+*.kicad_prl
+*-backups/
+_autosave-*
+~*.lck
+fp-info-cache
+*.launch
